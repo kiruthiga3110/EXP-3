@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Kiruthiga B | **Reg. No.:** |26018327 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |28/11/2026 | **Batch / Section:** |26ODJ166 |
 
 ---
 
@@ -46,54 +46,43 @@ To control the status of the given lamp by using two-way switches.
 ## A. DIRECT CONNECTION
 
 ### Circuit diagram
+<img width="1200" height="710" alt="WhatsApp Image 2026-11-28 at 9 35 11 PM" src="https://github.com/user-attachments/assets/6fda383f-520a-4601-b5eb-bf65c7c3e9d1" />
 
-*[ Insert the direct connection circuit diagram here ]*
+
 
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
+<img width="1200" height="704" alt="WhatsApp Image 2026-11-28 at 9 34 52 PM" src="https://github.com/user-attachments/assets/16663401-a571-45aa-9f79-7025611a3765" />
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
+<img width="1200" height="703" alt="WhatsApp Image 2026-11-28 at 9 35 53 PM" src="https://github.com/user-attachments/assets/f68a211b-7d26-4dc4-818e-4e431e553b9c" />
 
-*[ Insert the cross connection circuit diagram here ]*
 
 **Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
+<img width="1200" height="774" alt="WhatsApp Image 2026-11-28 at 9 35 33 PM" src="https://github.com/user-attachments/assets/1dfc4a81-3f1b-402f-99a7-66a70e9078d9" />
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
-
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
 
 ## SIMULATION USING PROTEUS
 
 Build both the direct and cross connection circuits in Proteus using an AC source, two SPDT switches and a lamp. Run the simulation for each switch combination and paste screenshots showing the lamp ON and OFF states.
 
 ### A. Direct connection – simulation
+<img width="1105" height="655" alt="Screenshot 2026-11-28 213718" src="https://github.com/user-attachments/assets/6b64473b-9937-4d75-9949-fe24bfb7114b" />
 
-*[ Paste the Proteus direct connection simulation screenshot here ]*
+
 
 **Figure 3:** Proteus simulation – direct connection
 
 ### B. Cross connection – simulation
 
-*[ Paste the Proteus cross connection simulation screenshot here ]*
+<img width="1226" height="880" alt="Screenshot 2026-11-28 131545" src="https://github.com/user-attachments/assets/3051c7b0-e8ea-4915-b7e5-e01729a1d1e8" />
 
 **Figure 4:** Proteus simulation – cross connection
 
