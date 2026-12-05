@@ -46,27 +46,26 @@ To control the status of the given lamp by using two-way switches.
 ## A. DIRECT CONNECTION
 
 ### Circuit diagram
-<img width="1200" height="710" alt="WhatsApp Image 2026-11-28 at 9 35 11 PM" src="https://github.com/user-attachments/assets/6fda383f-520a-4601-b5eb-bf65c7c3e9d1" />
-
-
+<img width="1536" height="923" alt="WhatsApp Image 2026-12-05 at 9 13 25 PM" src="https://github.com/user-attachments/assets/76208697-ee3d-4b84-b8c9-81330100a2d3" />
 
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
-<img width="1200" height="704" alt="WhatsApp Image 2026-11-28 at 9 34 52 PM" src="https://github.com/user-attachments/assets/16663401-a571-45aa-9f79-7025611a3765" />
+<img width="1536" height="943" alt="WhatsApp Image 2026-12-05 at 9 13 35 PM" src="https://github.com/user-attachments/assets/955af284-508c-45e6-8409-d1cea570af7b" />
 
 
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
-<img width="1200" height="703" alt="WhatsApp Image 2026-11-28 at 9 35 53 PM" src="https://github.com/user-attachments/assets/f68a211b-7d26-4dc4-818e-4e431e553b9c" />
+<img width="1536" height="854" alt="WhatsApp Image 2026-12-05 at 9 13 43 PM" src="https://github.com/user-attachments/assets/66fc13f1-ce4f-4df5-af3f-f8764f85fa17" />
 
 
 **Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
-<img width="1200" height="774" alt="WhatsApp Image 2026-11-28 at 9 35 33 PM" src="https://github.com/user-attachments/assets/1dfc4a81-3f1b-402f-99a7-66a70e9078d9" />
+<img width="1536" height="1220" alt="WhatsApp Image 2026-12-05 at 9 13 52 PM" src="https://github.com/user-attachments/assets/3494f732-4373-4b51-ac29-2f5f8d8a2b98" />
+
 
 
 ## SIMULATION USING PROTEUS
